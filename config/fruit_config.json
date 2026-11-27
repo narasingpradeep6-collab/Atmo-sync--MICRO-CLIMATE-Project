@@ -1,0 +1,40 @@
+
+{
+  "fruits": [
+    {
+      "fruit": "Avocado",
+      "ideal_temp_min": 5,
+      "ideal_temp_max": 8,
+      "ideal_humidity_min": 85,
+      "ideal_humidity_max": 95
+    },
+    {
+      "fruit": "Apple",
+      "ideal_temp_min": 0,
+      "ideal_temp_max": 4,
+      "ideal_humidity_min": 90,
+      "ideal_humidity_max": 95
+    },
+    {
+      "fruit": "Banana",
+      "ideal_temp_min": 13,
+      "ideal_temp_max": 14,
+      "ideal_humidity_min": 85,
+      "ideal_humidity_max": 95
+    },
+    {
+      "fruit": "Mango",
+      "ideal_temp_min": 10,
+      "ideal_temp_max": 13,
+      "ideal_humidity_min": 85,
+      "ideal_humidity_max": 90
+    },
+    {
+      "fruit": "Strawberry",
+      "ideal_temp_min": 0,
+      "ideal_temp_max": 2,
+      "ideal_humidity_min": 90,
+      "ideal_humidity_max": 95
+    }
+  ]
+}

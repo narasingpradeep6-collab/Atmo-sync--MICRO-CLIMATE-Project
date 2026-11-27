@@ -1,0 +1,35 @@
+
+{
+  "trucks": [
+    {
+      "truck_id": "C001",
+      "source": "Chennai",
+      "destination": "Bengaluru",
+      "status": "In Transit"
+    },
+    {
+      "truck_id": "C002",
+      "source": "Chennai",
+      "destination": "Hyderabad",
+      "status": "In Transit"
+    },
+    {
+      "truck_id": "C003",
+      "source": "Bengaluru",
+      "destination": "Chennai",
+      "status": "In Transit"
+    },
+    {
+      "truck_id": "C004",
+      "source": "Hyderabad",
+      "destination": "Mumbai",
+      "status": "In Transit"
+    },
+    {
+      "truck_id": "C005",
+      "source": "Chennai",
+      "destination": "Pune",
+      "status": "In Transit"
+    }
+  ]
+}

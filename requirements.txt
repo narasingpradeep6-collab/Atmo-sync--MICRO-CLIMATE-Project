@@ -1,0 +1,6 @@
+kafka-python
+pandas
+numpy
+matplotlib
+snowflake-connector-python[pandas]
+python-dotenv

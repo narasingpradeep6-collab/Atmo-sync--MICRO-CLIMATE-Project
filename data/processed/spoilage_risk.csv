@@ -1,0 +1,126 @@
+truck_id,fruit,temperature,humidity,vibration,timestamp,spoilage_risk_percent,risk_level,recommendation
+C001,Avocado,6.81,88.09,0.39,2026-11-25 21:26:35.844257,3.86,Low,Continue monitoring
+C001,Apple,6.81,88.09,0.39,2026-11-25 21:26:35.844257,17.96,Low,Continue monitoring
+C001,Banana,6.81,88.09,0.39,2026-11-25 21:26:35.844257,28.62,Low,Continue monitoring
+C001,Mango,6.81,88.09,0.39,2026-11-25 21:26:35.844257,16.62,Low,Continue monitoring
+C001,Strawberry,6.81,88.09,0.39,2026-11-25 21:26:35.844257,25.96,Low,Continue monitoring
+C002,Avocado,11.84,70.72,0.48,2026-11-25 21:26:35.948570,44.49,Medium,Check storage conditions
+C002,Apple,11.84,70.72,0.48,2026-11-25 21:26:35.948570,67.99,High,Prioritize cargo inspection
+C002,Banana,11.84,70.72,0.48,2026-11-25 21:26:35.948570,33.77,Medium,Check storage conditions
+C002,Mango,11.84,70.72,0.48,2026-11-25 21:26:35.948570,29.13,Low,Continue monitoring
+C002,Strawberry,11.84,70.72,0.48,2026-11-25 21:26:35.948570,75.99,High,Prioritize cargo inspection
+C003,Avocado,4.59,89.3,0.29,2026-11-25 21:26:35.948747,1.64,Low,Continue monitoring
+C003,Apple,4.59,89.3,0.29,2026-11-25 21:26:35.948747,3.41,Low,Continue monitoring
+C003,Banana,4.59,89.3,0.29,2026-11-25 21:26:35.948747,33.64,Medium,Check storage conditions
+C003,Mango,4.59,89.3,0.29,2026-11-25 21:26:35.948747,21.64,Low,Continue monitoring
+C003,Strawberry,4.59,89.3,0.29,2026-11-25 21:26:35.948747,11.41,Low,Continue monitoring
+C004,Avocado,6.16,85.92,0.5,2026-11-25 21:26:35.948783,8.57,Low,Continue monitoring
+C004,Apple,6.16,85.92,0.5,2026-11-25 21:26:35.948783,23.33,Low,Continue monitoring
+C004,Banana,6.16,85.92,0.5,2026-11-25 21:26:35.948783,35.93,Medium,Check storage conditions
+C004,Mango,6.16,85.92,0.5,2026-11-25 21:26:35.948783,23.93,Low,Continue monitoring
+C004,Strawberry,6.16,85.92,0.5,2026-11-25 21:26:35.948783,31.33,Medium,Check storage conditions
+C005,Avocado,3.83,72.21,0.48,2026-11-25 21:26:35.948890,31.58,Medium,Check storage conditions
+C005,Apple,3.83,72.21,0.48,2026-11-25 21:26:35.948890,34.4,Medium,Check storage conditions
+C005,Banana,3.83,72.21,0.48,2026-11-25 21:26:35.948890,63.58,High,Prioritize cargo inspection
+C005,Mango,3.83,72.21,0.48,2026-11-25 21:26:35.948890,51.58,Medium,Check storage conditions
+C005,Strawberry,3.83,72.21,0.48,2026-11-25 21:26:35.948890,41.72,Medium,Check storage conditions
+C001,Avocado,11.69,71.3,0.27,2026-11-25 21:26:40.963351,35.31,Medium,Check storage conditions
+C001,Apple,11.69,71.3,0.27,2026-11-25 21:26:40.963351,58.81,Medium,Check storage conditions
+C001,Banana,11.69,71.3,0.27,2026-11-25 21:26:40.963351,25.79,Low,Continue monitoring
+C001,Mango,11.69,71.3,0.27,2026-11-25 21:26:40.963351,20.55,Low,Continue monitoring
+C001,Strawberry,11.69,71.3,0.27,2026-11-25 21:26:40.963351,66.81,High,Prioritize cargo inspection
+C002,Avocado,6.21,79.43,0.31,2026-11-25 21:26:40.963831,8.78,Low,Continue monitoring
+C002,Apple,6.21,79.43,0.31,2026-11-25 21:26:40.963831,25.12,Low,Continue monitoring
+C002,Banana,6.21,79.43,0.31,2026-11-25 21:26:40.963831,35.94,Medium,Check storage conditions
+C002,Mango,6.21,79.43,0.31,2026-11-25 21:26:40.963831,23.94,Low,Continue monitoring
+C002,Strawberry,6.21,79.43,0.31,2026-11-25 21:26:40.963831,33.12,Medium,Check storage conditions
+C003,Avocado,7.52,87.49,0.32,2026-11-25 21:26:40.964682,0.86,Low,Continue monitoring
+C003,Apple,7.52,87.49,0.32,2026-11-25 21:26:40.964682,18.7,Low,Continue monitoring
+C003,Banana,7.52,87.49,0.32,2026-11-25 21:26:40.964682,22.78,Low,Continue monitoring
+C003,Mango,7.52,87.49,0.32,2026-11-25 21:26:40.964682,10.78,Low,Continue monitoring
+C003,Strawberry,7.52,87.49,0.32,2026-11-25 21:26:40.964682,26.7,Low,Continue monitoring
+C004,Avocado,7.65,75.6,0.31,2026-11-25 21:26:40.965016,14.53,Low,Continue monitoring
+C004,Apple,7.65,75.6,0.31,2026-11-25 21:26:40.965016,36.63,Medium,Check storage conditions
+C004,Banana,7.65,75.6,0.31,2026-11-25 21:26:40.965016,35.93,Medium,Check storage conditions
+C004,Mango,7.65,75.6,0.31,2026-11-25 21:26:40.965016,23.93,Low,Continue monitoring
+C004,Strawberry,7.65,75.6,0.31,2026-11-25 21:26:40.965016,44.63,Medium,Check storage conditions
+C005,Avocado,8.9,73.12,0.33,2026-11-25 21:26:40.965185,22.71,Low,Continue monitoring
+C005,Apple,8.9,73.12,0.33,2026-11-25 21:26:40.965185,46.21,Medium,Check storage conditions
+C005,Banana,8.9,73.12,0.33,2026-11-25 21:26:40.965185,35.51,Medium,Check storage conditions
+C005,Mango,8.9,73.12,0.33,2026-11-25 21:26:40.965185,23.51,Low,Continue monitoring
+C005,Strawberry,8.9,73.12,0.33,2026-11-25 21:26:40.965185,54.21,Medium,Check storage conditions
+C001,Avocado,6.75,76.4,0.12,2026-11-25 21:26:45.981719,12.9,Low,Continue monitoring
+C001,Apple,6.75,76.4,0.12,2026-11-25 21:26:45.981719,31.4,Medium,Check storage conditions
+C001,Banana,6.75,76.4,0.12,2026-11-25 21:26:45.981719,37.9,Medium,Check storage conditions
+C001,Mango,6.75,76.4,0.12,2026-11-25 21:26:45.981719,25.9,Low,Continue monitoring
+C001,Strawberry,6.75,76.4,0.12,2026-11-25 21:26:45.981719,39.4,Medium,Check storage conditions
+C002,Avocado,3.27,76.51,0.2,2026-11-25 21:26:45.982278,19.65,Low,Continue monitoring
+C002,Apple,3.27,76.51,0.2,2026-11-25 21:26:45.982278,20.23,Low,Continue monitoring
+C002,Banana,3.27,76.51,0.2,2026-11-25 21:26:45.982278,51.65,Medium,Check storage conditions
+C002,Mango,3.27,76.51,0.2,2026-11-25 21:26:45.982278,39.65,Medium,Check storage conditions
+C002,Strawberry,3.27,76.51,0.2,2026-11-25 21:26:45.982278,25.31,Low,Continue monitoring
+C003,Avocado,4.09,70.6,0.26,2026-11-25 21:26:45.983442,25.24,Low,Continue monitoring
+C003,Apple,4.09,70.6,0.26,2026-11-25 21:26:45.983442,29.46,Low,Continue monitoring
+C003,Banana,4.09,70.6,0.26,2026-11-25 21:26:45.983442,57.24,Medium,Check storage conditions
+C003,Mango,4.09,70.6,0.26,2026-11-25 21:26:45.983442,45.24,Medium,Check storage conditions
+C003,Strawberry,4.09,70.6,0.26,2026-11-25 21:26:45.983442,37.46,Medium,Check storage conditions
+C004,Avocado,7.03,73.41,0.48,2026-11-25 21:26:45.983975,25.1,Low,Continue monitoring
+C004,Apple,7.03,73.41,0.48,2026-11-25 21:26:45.983975,44.72,Medium,Check storage conditions
+C004,Banana,7.03,73.41,0.48,2026-11-25 21:26:45.983975,48.98,Medium,Check storage conditions
+C004,Mango,7.03,73.41,0.48,2026-11-25 21:26:45.983975,36.98,Medium,Check storage conditions
+C004,Strawberry,7.03,73.41,0.48,2026-11-25 21:26:45.983975,52.72,Medium,Check storage conditions
+C005,Avocado,10.54,94.84,0.26,2026-11-25 21:26:45.984276,10.16,Low,Continue monitoring
+C005,Apple,10.54,94.84,0.26,2026-11-25 21:26:45.984276,26.16,Low,Continue monitoring
+C005,Banana,10.54,94.84,0.26,2026-11-25 21:26:45.984276,9.84,Low,Continue monitoring
+C005,Mango,10.54,94.84,0.26,2026-11-25 21:26:45.984276,7.26,Low,Continue monitoring
+C005,Strawberry,10.54,94.84,0.26,2026-11-25 21:26:45.984276,34.16,Medium,Check storage conditions
+C001,Avocado,7.73,89.24,0.26,2026-11-25 21:26:50.999248,0.0,Low,Continue monitoring
+C001,Apple,7.73,89.24,0.26,2026-11-25 21:26:50.999248,16.06,Low,Continue monitoring
+C001,Banana,7.73,89.24,0.26,2026-11-25 21:26:50.999248,21.08,Low,Continue monitoring
+C001,Mango,7.73,89.24,0.26,2026-11-25 21:26:50.999248,9.08,Low,Continue monitoring
+C001,Strawberry,7.73,89.24,0.26,2026-11-25 21:26:50.999248,24.06,Low,Continue monitoring
+C002,Avocado,5.72,93.58,0.34,2026-11-25 21:26:50.999853,1.71,Low,Continue monitoring
+C002,Apple,5.72,93.58,0.34,2026-11-25 21:26:50.999853,8.59,Low,Continue monitoring
+C002,Banana,5.72,93.58,0.34,2026-11-25 21:26:50.999853,30.83,Medium,Check storage conditions
+C002,Mango,5.72,93.58,0.34,2026-11-25 21:26:50.999853,24.2,Low,Continue monitoring
+C002,Strawberry,5.72,93.58,0.34,2026-11-25 21:26:50.999853,16.59,Low,Continue monitoring
+C003,Avocado,10.59,74.4,0.19,2026-11-25 21:26:51.001053,26.26,Low,Continue monitoring
+C003,Apple,10.59,74.4,0.19,2026-11-25 21:26:51.001053,49.76,Medium,Check storage conditions
+C003,Banana,10.59,74.4,0.19,2026-11-25 21:26:51.001053,25.54,Low,Continue monitoring
+C003,Mango,10.59,74.4,0.19,2026-11-25 21:26:51.001053,15.9,Low,Continue monitoring
+C003,Strawberry,10.59,74.4,0.19,2026-11-25 21:26:51.001053,57.76,Medium,Check storage conditions
+C004,Avocado,6.93,70.22,0.49,2026-11-25 21:26:51.001613,30.31,Medium,Check storage conditions
+C004,Apple,6.93,70.22,0.49,2026-11-25 21:26:51.001613,49.53,Medium,Check storage conditions
+C004,Banana,6.93,70.22,0.49,2026-11-25 21:26:51.001613,54.59,Medium,Check storage conditions
+C004,Mango,6.93,70.22,0.49,2026-11-25 21:26:51.001613,42.59,Medium,Check storage conditions
+C004,Strawberry,6.93,70.22,0.49,2026-11-25 21:26:51.001613,57.53,Medium,Check storage conditions
+C005,Avocado,11.21,80.77,0.3,2026-11-25 21:26:51.001832,19.19,Low,Continue monitoring
+C005,Apple,11.21,80.77,0.3,2026-11-25 21:26:51.001832,42.69,Medium,Check storage conditions
+C005,Banana,11.21,80.77,0.3,2026-11-25 21:26:51.001832,13.51,Low,Continue monitoring
+C005,Mango,11.21,80.77,0.3,2026-11-25 21:26:51.001832,6.35,Low,Continue monitoring
+C005,Strawberry,11.21,80.77,0.3,2026-11-25 21:26:51.001832,50.69,Medium,Check storage conditions
+C001,Avocado,5.0,77.96,0.29,2026-11-25 21:26:56.017616,10.56,Low,Continue monitoring
+C001,Apple,5.0,77.96,0.29,2026-11-25 21:26:56.017616,22.06,Low,Continue monitoring
+C001,Banana,5.0,77.96,0.29,2026-11-25 21:26:56.017616,42.56,Medium,Check storage conditions
+C001,Mango,5.0,77.96,0.29,2026-11-25 21:26:56.017616,30.56,Medium,Check storage conditions
+C001,Strawberry,5.0,77.96,0.29,2026-11-25 21:26:56.017616,30.06,Medium,Check storage conditions
+C002,Avocado,7.87,93.17,0.11,2026-11-25 21:26:56.018178,0.0,Low,Continue monitoring
+C002,Apple,7.87,93.17,0.11,2026-11-25 21:26:56.018178,15.48,Low,Continue monitoring
+C002,Banana,7.87,93.17,0.11,2026-11-25 21:26:56.018178,20.52,Low,Continue monitoring
+C002,Mango,7.87,93.17,0.11,2026-11-25 21:26:56.018178,13.28,Low,Continue monitoring
+C002,Strawberry,7.87,93.17,0.11,2026-11-25 21:26:56.018178,23.48,Low,Continue monitoring
+C003,Avocado,9.59,76.73,0.17,2026-11-25 21:26:56.019377,18.76,Low,Continue monitoring
+C003,Apple,9.59,76.73,0.17,2026-11-25 21:26:56.019377,42.26,Medium,Check storage conditions
+C003,Banana,9.59,76.73,0.17,2026-11-25 21:26:56.019377,26.04,Low,Continue monitoring
+C003,Mango,9.59,76.73,0.17,2026-11-25 21:26:56.019377,14.04,Low,Continue monitoring
+C003,Strawberry,9.59,76.73,0.17,2026-11-25 21:26:56.019377,50.26,Medium,Check storage conditions
+C004,Avocado,8.3,85.18,0.2,2026-11-25 21:26:56.019915,1.2,Low,Continue monitoring
+C004,Apple,8.3,85.18,0.2,2026-11-25 21:26:56.019915,24.43,Low,Continue monitoring
+C004,Banana,8.3,85.18,0.2,2026-11-25 21:26:56.019915,18.8,Low,Continue monitoring
+C004,Mango,8.3,85.18,0.2,2026-11-25 21:26:56.019915,6.8,Low,Continue monitoring
+C004,Strawberry,8.3,85.18,0.2,2026-11-25 21:26:56.019915,32.43,Medium,Check storage conditions
+C005,Avocado,6.52,72.95,0.21,2026-11-25 21:26:56.020126,18.07,Low,Continue monitoring
+C005,Apple,6.52,72.95,0.21,2026-11-25 21:26:56.020126,35.65,Medium,Check storage conditions
+C005,Banana,6.52,72.95,0.21,2026-11-25 21:26:56.020126,43.99,Medium,Check storage conditions
+C005,Mango,6.52,72.95,0.21,2026-11-25 21:26:56.020126,31.99,Medium,Check storage conditions
+C005,Strawberry,6.52,72.95,0.21,2026-11-25 21:26:56.020126,43.65,Medium,Check storage conditions
