@@ -1,37 +1,75 @@
 # AtmoSync 2.0 – Climate Tracking and Spoilage Risk Analytics
 
-## Project Overview
-AtmoSync 2.0 is a climate-monitoring and data analytics project designed to process environmental sensor readings and analyze potential fruit spoilage risks during transportation.
+## 1. Project Overview
 
-The project combines simulated sensor data, Python data processing, Apache Kafka streaming, data analytics, and Snowflake integration.
+AtmoSync 2.0 is a climate-monitoring and data analytics project designed to monitor environmental conditions during fruit transportation and analyze potential spoilage risks.
 
-## Project Objectives
-- Generate simulated environmental sensor readings.
-- Collect and process sensor data.
-- Clean datasets using Python.
+The project uses simulated sensor readings, Python data processing, Apache Kafka, Snowflake and Power BI to create an end-to-end data analytics workflow.
+
+## 2. Project Objectives
+
+- Generate environmental sensor readings.
+- Process and clean sensor datasets.
+- Analyze temperature, humidity and vibration.
 - Calculate fruit spoilage risk.
 - Perform exploratory data analysis.
-- Visualize temperature and spoilage patterns.
 - Stream sensor data using Apache Kafka.
-- Store analytical data in Snowflake.
+- Integrate analytical data with Snowflake.
+- Visualize insights using Power BI.
 
-## Technologies
-- Python
-- Pandas and NumPy
-- Matplotlib
-- Apache Kafka
-- Snowflake
-- SQL
+## 3. Technologies Used
 
-## Project Structure
+| Technology | Purpose |
+|---|---|
+| Python | Data processing |
+| Pandas, NumPy | Data cleaning and analysis |
+| Matplotlib | Data visualization |
+| Apache Kafka | Data streaming |
+| Snowflake | Cloud data warehouse |
+| SQL | Database operations |
+| Power BI | Interactive dashboard |
+
+## 4. Project Structure
+
 - config/ – Fruit and truck configurations
 - data/raw/ – Raw sensor datasets
-- data/processed/ – Cleaned data and risk results
-- docs/images/ – Project visualizations
-- snowflake/sql/ – Database creation scripts
-- src/ – Python source code
+- data/processed/ – Cleaned datasets and spoilage risk results
+- dashboards/power_bi/ – Power BI dashboard
+- docs/images/ – Analytical visualizations
+- snowflake/sql/ – Snowflake SQL scripts
+- src/simulator/ – Sensor data generation
+- src/processing/ – Data cleaning
+- src/risk_engine/ – Spoilage risk calculation
+- src/analytics/ – Exploratory data analysis
+- src/kafka/ – Kafka producer and consumer
+- src/ – Snowflake integration modules
 
-## Installation
+## 5. Data Analytics Workflow
+
+1. Generate simulated sensor readings.
+2. Store raw sensor data.
+3. Clean and preprocess the datasets.
+4. Calculate spoilage risk.
+5. Perform exploratory data analysis.
+6. Stream sensor readings using Kafka.
+7. Prepare Snowflake database and tables.
+8. Visualize analytical results using Power BI.
+
+## 6. Dashboard
+
+The project includes an interactive Power BI dashboard.
+
+Dashboard file:
+dashboards/power_bi/Atmosync2.0 Dashboard.pbix
+
+## 7. Visualizations
+
+The project includes:
+- Fruit spoilage risk analysis
+- Risk distribution
+- Truck temperature analysis
+
+## 8. Installation
 
 Create a virtual environment:
 
@@ -46,19 +84,13 @@ Configure your local environment variables in a .env file.
 
 Never upload credentials or private keys to GitHub.
 
-## Main Modules
-1. Sensor Simulator
-2. Data Processing
-3. Spoilage Risk Engine
-4. Exploratory Data Analysis
-5. Kafka Producer and Consumer
-6. Snowflake Integration
+## 9. Future Enhancements
 
-## Future Improvements
-- Interactive Tableau dashboards
-- Power BI dashboards
-- Enhanced real-time monitoring
-- Advanced spoilage prediction
+- Tableau dashboard integration
+- Advanced spoilage prediction models
+- Real-time monitoring improvements
+- Additional sensor analytics
 
-## Project
-AtmoSync 2.0 – Climate Tracking and Sensor Data Analytics.
+## 10. Project Outcome
+
+AtmoSync 2.0 demonstrates an end-to-end data analytics workflow combining sensor data simulation, Python processing, streaming technologies, cloud data warehousing and business intelligence visualization.
